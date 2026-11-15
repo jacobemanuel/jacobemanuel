@@ -6,6 +6,8 @@ I'm a software engineer in Munich with a background in Management & Technology. 
 
 ## Selected work
 
+- **[LEKS](https://github.com/jacobemanuel/leks)** · Tooling, open source<br>
+  Local search for coding agents that knows which decision is still current. It indexes notes, PDFs, Word files and code on your own machine and serves them over MCP, so Claude Code, GitHub Copilot or Codex get back the few passages that answer, each cited by file and line, with a replaced decision ranked below its successor. In my tests Claude Code answered 89% of the questions right with LEKS against 75% without, on a 15% smaller bill. On 695 held-out questions about the Python PEPs it had the right note in the top 5 for 93.4%, ahead of qmd (86.5%), knowledge-rag (83.3%) and MemPalace (81.2%). Public: the code with more than 1,000 tests that run in CI on macOS, Linux and Windows, [a benchmark anyone can rerun](https://github.com/jacobemanuel/leks/blob/main/docs/benchmark.md) and [the comparison with other local search tools](https://github.com/jacobemanuel/leks/blob/main/docs/comparison.md).
 - **[Gaussian Splatting on Apple Vision Pro](https://github.com/jacobemanuel/gaussian-splatting-vision-pro)** · Research, TUM<br>
   Test bench that turns CAD models into Gaussian splats and measures them on a standalone headset: how close each trained model stays to the CAD original and what it costs to render. Each CAD model is rendered from 150 viewpoints spread evenly over a Fibonacci sphere. 470 splat models of five CAD models trained with OpenSplat on cloud GPUs, and 545,903 frames measured on the headset. Every number can be rebuilt from the raw records, which stay private for now. Public: the case study with [the view rig and its tests](https://github.com/jacobemanuel/gaussian-splatting-vision-pro/tree/main/code/view-rig) and [an open pull request to MetalSplatter](https://github.com/scier/MetalSplatter/pull/73).
 - **[Large-scale Gaussian Splatting](https://github.com/jacobemanuel/large-scale-gaussian-splatting)** · Research, TUM-XR<br>
@@ -16,8 +18,6 @@ I'm a software engineer in Munich with a background in Management & Technology. 
   App for full-scale vehicle design reviews on a headset, in mixed reality on a physical seating buck (a mock-up with real seats and a real steering wheel) or in 360° environments. Since October 2025 I have developed it with a colleague, on requirements from my team lead, who owns the product. As technical lead I proposed the next architecture, which an external development partner is now building under my technical oversight.
 - **[Automotive content pipeline](https://github.com/jacobemanuel/automotive-content-pipeline-portfolio)** · Industry<br>
   Workflow and tools that take car interiors from engineering CAD to the headset app. I took over the team's Blender add-on and have released eight versions of it. It sets the hierarchy and naming, decimates, fixes normals and unwraps UVs in a few clicks, so a designer hands over a build that works in the app. Trim is fitted from reference photos with an AI agent laying out the UVs, in millimetres, so quilting and stitching keep their real size while the seats lose about 70% of their triangles.
-- **[LEKS](https://github.com/jacobemanuel/leks)** · Tooling, version 2.0<br>
-  Local knowledge system for a long-running engineering project, read by people in Obsidian and queried by AI coding agents over MCP. In a scaling test with 10,027 pages, 91 of them real, 95% of searches finish within 68 ms. A hybrid search with a small local embedding model is in testing. Public: the case study and [the engine's code with 124 tests](https://github.com/jacobemanuel/leks/tree/main/engine).
 - **[Probabilistic building energy prediction](https://github.com/jacobemanuel/building-energy-gpr)** · Course project, TUM<br>
   Heating and cooling load prediction for building designs, with a checked uncertainty range for each prediction. I compared three standard models on the same held-out splits and no single model won: the random forest was best on heating load, the Gaussian process on cooling load, with 97.6% of the variance explained. Its 90% ranges caught 91.6% of the true cooling loads, close to target, and were too cautious on heating, at 96.1%. Public: the code, data, tests and CI.
 - **[AI Study Buddy](https://github.com/jacobemanuel/ai-study-buddy)** · Course project, TUM<br>
@@ -29,7 +29,7 @@ I'm a software engineer in Munich with a background in Management & Technology. 
 
 - **Languages:** Python, C#, Swift
 - **XR and 3D:** Unity, OpenXR, RealityKit, PolySpatial, SwiftUI, Metal, Blender, Unity Asset Transformer (Pixyz)
-- **Machine learning:** PyTorch, NumPy, scikit-learn
+- **Machine learning:** PyTorch, NumPy, scikit-learn, local embedding and reranker models
 - **GPU and cloud:** OpenSplat (CUDA, LibTorch), Google Cloud
 
 ## About
