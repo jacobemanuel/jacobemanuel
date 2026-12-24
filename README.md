@@ -1,29 +1,70 @@
+<!-- Audience: external -->
 # Jakub Majewski
 
-I'm a software engineer in Munich with a background in Management & Technology. I build software end to end: machine learning, knowledge tools for teams that use AI agents, and real-time 3D and XR from engineering CAD. At TUM I research Gaussian Splatting for real-time 3D on standalone headsets, together with [Qing Cheng](https://cvg.cit.tum.de/members/cheq) and supervised at [Prof. Daniel Cremers' Chair of Computer Vision and Artificial Intelligence](https://cvg.cit.tum.de/members/cremers).
+I’m a software engineer in Munich. I lead the technical work on an XR app for car designers. I’ve also built a dental scan viewer for Apple Vision Pro and created LEKS, a local search engine for coding agents.
 
-**[majewski.studio](https://majewski.studio)** · [LinkedIn](https://www.linkedin.com/in/majewski-studio) · [contact@majewski.studio](mailto:contact@majewski.studio)
+At TUM, I study how to keep large 3D scans sharp as you move through them. I work with [Qing Cheng](https://cvg.cit.tum.de/members/cheq) at [Prof. Daniel Cremers’ Chair of Computer Vision and Artificial Intelligence](https://cvg.cit.tum.de/members/cremers).
+
+**[majewski.studio](https://majewski.studio/)** · [LinkedIn](https://www.linkedin.com/in/majewski-studio) · [contact@majewski.studio](mailto:contact@majewski.studio)
 
 ## Selected work
 
-- **[Large-scale Gaussian Splatting for XR](https://github.com/jacobemanuel/large-scale-gaussian-splatting)** · Research, TUM-XR<br>
-  At 90 Hz, a headset has about 11 milliseconds per frame. Which parts of a 3D scan should it render, when, and in how much detail? I captured [Bismarck Tower](https://superspl.at/scene/77398c1a), [Leukerbad](https://superspl.at/scene/5fceed98) and [TUM Campus](https://superspl.at/scene/193ca7e8) with TUM-XR, totalling 91.9 million splats. In a separate [Apple Vision Pro test](https://majewski.studio/#p9-scale), I rendered 4.83× as many splats in 12% less GPU time per frame at half scale (medians across 35 fixed views relative to full scale).
-- **[receptionOS Visualizer](https://github.com/jacobemanuel/receptionos-visualizer-portfolio)** · Industry, for [receptionOS](https://receptionos.com/)<br>
-  XR app for dental clinics that puts a patient's face scan, jaw scans and CBCT into one 3D scene at true scale: grab any part, see through layers or cut them open, correct the colour and measure on the scan surface, all on the headset and offline. I took it from an early proof of concept to the release on my own. Public: the case study and [a code sample](https://github.com/jacobemanuel/receptionos-visualizer-portfolio/tree/main/code/scene-lifecycle).
-- **[From CAD to 3D Gaussian Splats](https://github.com/jacobemanuel/gaussian-splatting-vision-pro)** · Research, TUM<br>
-  I rendered five CAD models from 150 angles each in Blender, trained Gaussian splats on those images and measured GPU time on Apple Vision Pro. With eight copies on screen, one training variant held 100 Hz with a quarter of the splats at matched image quality. The other ran at 72 to 75 Hz. I used one headset and rendered base colour only. [Camera rig](https://github.com/jacobemanuel/gaussian-splatting-vision-pro/tree/main/code/view-rig) · [MetalSplatter pull request](https://github.com/scier/MetalSplatter/pull/73)
-- **[Automotive XR](https://github.com/jacobemanuel/automotive-spatial-visualization-portfolio)** · Industry, in-house application<br>
-  App for full-scale vehicle design reviews on a headset, in mixed reality on a physical seating buck (a mock-up with real seats and a real steering wheel) or in 360° environments. Since October 2025 I have developed it with a colleague, on requirements from my team lead, who owns the product. As technical lead I proposed the next architecture, which an external development partner is now building under my technical oversight.
-- **[Automotive content pipeline](https://github.com/jacobemanuel/automotive-content-pipeline-portfolio)** · Industry<br>
-  Workflow and tools that take car interiors from engineering CAD to the headset app. I took over the team's Blender add-on and have released eight versions of it. It sets the hierarchy and naming, decimates, fixes normals and unwraps UVs in a few clicks, so a designer hands over a build that works in the app. Trim is fitted from reference photos with an AI agent laying out the UVs, in millimetres, so quilting and stitching keep their real size while the seats lose about 70% of their triangles. In the full review build the whole car went from about 1.8 million to 1.0 million triangles.
-- **[LEKS](https://github.com/jacobemanuel/leks)** (Local Engineering Knowledge Search) · Tooling, open source<br>
-  Local search for coding agents that knows which decision is still current. It indexes notes, PDFs, Word files and code on your own machine and serves them over MCP, so Claude Code, GitHub Copilot or Codex get back the few passages that answer, each cited by file and line, with a replaced decision ranked below its successor. In my tests of version 3.0, Claude Code answered 89% of the questions right with LEKS against 75% without, on a 15% smaller bill. On 695 held-out questions about the Python PEPs it had the right note in the top 5 for 93.4%, ahead of qmd (86.5%), knowledge-rag (83.3%) and MemPalace (81.2%). Public: the code with more than 1,000 tests that run in CI on macOS, Linux and Windows, [a benchmark anyone can rerun](https://github.com/jacobemanuel/leks/blob/main/docs/benchmark.md) and [the comparison with other local search tools](https://github.com/jacobemanuel/leks/blob/main/docs/comparison.md).
-- **[Probabilistic building energy prediction](https://github.com/jacobemanuel/building-energy-gpr)** · Course project, TUM<br>
-  Heating and cooling load prediction for building designs, with a checked uncertainty range for each prediction. I compared three standard models on the same held-out splits and no single model won: the random forest was best on heating load, the Gaussian process on cooling load, with 97.6% of the variance explained. Its 90% ranges caught 91.6% of the true cooling loads, close to target, and were too cautious on heating, at 96.1%. Public: the code, data, tests and CI.
-- **[AI Study Buddy](https://github.com/jacobemanuel/ai-study-buddy)** · Course project, TUM<br>
-  Platform for a user study that compares an AI text tutor with a speaking avatar tutor. I was technical and product lead in a five-person student team and built the platform end to end. Across all 30 participants, the mean score on the whole knowledge test rose by 21 percentage points, from about 74% before the session to 95% afterwards. Public: the case study and [the platform's code](https://github.com/jacobemanuel/ai-study-buddy/tree/main/platform), whose 54 tests run in CI.
-- **[XR safety training for industry](https://github.com/jacobemanuel/xr-safety-training-framework)** · Research, Linde Engineering and Gdańsk University of Technology<br>
-  VR safety training and design reviews for industrial plants at Linde Engineering, where I produced content from storyboards to VR-ready CAD models, and a research framework for designing such training that grew out of it. Twelve trainings I worked on are published in the [Meta Quest store](https://www.meta.com/experiences/profile/9101055249993942/), along with a free demo of the academy and a hub that opens the trainings a site has bought. At ACHEMA 2024 in Frankfurt I presented one of the trainings to Saudi Arabia's Deputy Minister of Industry and Mineral Resources. The work won the [faculty's award for the best master's thesis of 2024](https://majewski.studio/assets/award-2024.pdf).
+### [Large-scale Gaussian Splatting for XR](https://github.com/jacobemanuel/large-scale-gaussian-splatting)
+
+At 90 Hz, a headset has about 11 milliseconds to draw a frame. As you move through a scan, what should it draw now, what can wait, and how much detail can it keep?
+
+I captured [Bismarck Tower](https://superspl.at/scene/77398c1a), [Leukerbad](https://superspl.at/scene/5fceed98) and [TUM’s main campus](https://superspl.at/scene/193ca7e8) with TUM-XR. Together, the scans contain **91.9 million splats**. I held the number of visible splats constant and changed which ones I drew. GPU time varied by up to **10.55×**. I built a model that predicted GPU time more accurately than splat count alone on all nine public scenes I tested.
+
+[Look at the stove knobs.](https://majewski.studio/#p9-scale) Drawing more of the model with fewer pixels made them easier to see. Across 35 fixed views of five smaller scenes, the median changes were **4.83× as many splats per eye** and **12% less GPU time per frame**. [See where it took longer](https://jacobemanuel.github.io/large-scale-gaussian-splatting/#flowers).
+
+### [receptionOS Visualizer](https://github.com/jacobemanuel/receptionos-visualizer-portfolio)
+
+I took an offline dental scan viewer from proof of concept to delivery for [receptionOS](https://receptionos.com/). A dentist can slide a window across a face scan to see where the tooth roots sit in the jaw. The viewer runs entirely on Apple Vision Pro and reaches **over 70 fps** with seven models loaded.
+
+[Watch it on the headset](https://majewski.studio/#p2) · [Read the shader](https://github.com/jacobemanuel/receptionos-visualizer-portfolio/blob/main/code/cross-section/Window.hlsl) · [Reproduce the precision test](https://github.com/jacobemanuel/receptionos-visualizer-portfolio/blob/main/code/cross-section/precision.md#reproduce-the-comparison)
+
+### [From CAD to 3D Gaussian Splats](https://github.com/jacobemanuel/gaussian-splatting-vision-pro)
+
+I rendered five CAD models from 150 angles each in Blender, trained 470 splat models and wrote a NumPy renderer to measure image quality. In an offline comparison on one object’s training views, one variant used **75% fewer splats** for similar image quality with base colour alone. I added GPU timing to MetalSplatter. With eight copies on Apple Vision Pro, the smaller model held **100 Hz** while the other ran at **72 to 75 Hz**.
+
+[Camera rig and tests](https://github.com/jacobemanuel/gaussian-splatting-vision-pro/tree/main/code/view-rig) · [My timing patch](https://github.com/scier/MetalSplatter/pull/73)
+
+### [Automotive XR](https://github.com/jacobemanuel/automotive-spatial-visualization-portfolio)
+
+A colleague and I took over a prototype for reviewing car interiors on Apple Vision Pro. A designer sits in a real seat and can try different interiors without getting up. I lead the technical work, prototyped the next architecture and now oversee its implementation by an external team. [How I rendered a different reflection for each eye](https://github.com/jacobemanuel/automotive-spatial-visualization-portfolio#stereo-mirrors-without-planar-reflections).
+
+### [Automotive content pipeline](https://github.com/jacobemanuel/automotive-content-pipeline-portfolio)
+
+I took over the team’s Blender add-on and released eight updates. My tools simplify the geometry of a car interior while keeping details like the stitching on the seats at the right scale. One interior went from about **2.62 million to 0.94 million triangles**. [See the before-and-after measurements](https://github.com/jacobemanuel/automotive-content-pipeline-portfolio#measuring-the-result).
+
+### [LEKS](https://github.com/jacobemanuel/leks)
+
+I built a local search engine that helps coding agents tell which project decisions still apply. In a test on my research notes, Claude Code answered **89 of 100 questions** correctly with LEKS 3.0 and 75 without it. The sessions cost 15% less over three simulated workdays.
+
+I also published a [benchmark with 695 questions about Python proposals](https://github.com/jacobemanuel/leks/blob/main/docs/benchmark.md). LEKS 3.1 found the right proposal in its first five results **93.4%** of the time. The closest alternative I tested, qmd, reached 86.5%. [Compare the search tools](https://github.com/jacobemanuel/leks/blob/main/docs/comparison.md).
+
+### [Probabilistic building energy prediction](https://github.com/jacobemanuel/building-energy-gpr)
+
+I compared three models on 768 simulated building designs. A random forest gave the best heating estimates and a Gaussian process gave the best cooling estimates. I also checked how often the true value fell inside the Gaussian process’s 90% prediction interval. It did for 91.6% of cooling loads and 96.1% of heating loads on the [fixed test set](https://github.com/jacobemanuel/building-energy-gpr#results-on-the-fixed-split).
+
+### [AI Study Buddy](https://github.com/jacobemanuel/ai-study-buddy)
+
+I led product and engineering in a team of five at TUM and built the [study platform](https://github.com/jacobemanuel/ai-study-buddy/tree/main/platform). We compared a text tutor with a speaking avatar in a study with 30 participants. I linked each conversation to the participant’s test results and built a dashboard for reviewing sessions. [Study results](https://github.com/jacobemanuel/ai-study-buddy#research-question).
+
+### [XR safety training for industry](https://github.com/jacobemanuel/xr-safety-training-framework)
+
+At Linde Engineering, I helped build 12 VR training modules for industrial plants. At Gdańsk University of Technology, I surveyed 44 industry professionals and interviewed three members of the academy team. My [thesis on designing VR training](https://majewski.studio/assets/xr-training-portfolio.pdf) won the [faculty’s award for the best master’s thesis of 2024](https://majewski.studio/assets/award-2024.pdf).
+
+## About
+
+I’m studying Management & Technology at the Technical University of Munich, specialising in Computer Engineering. I completed my first master’s in Management at Gdańsk University of Technology, graduating with distinction.
+
+As Head of Strategic Development at [TUM-XR](https://tum-xr.com/), I pitch projects to industry partners, choose team leads and review what each team delivers. I’m restructuring the programme so students can work with TUM faculty on theses and joint research. I’m also a Senior Associate at [XR Association Munich e.V.](https://www.linkedin.com/company/xrmunich/).
+
+## Research and publications
+
+- **In preparation at TUM** · Two papers with Qing Cheng on [training splats from CAD models](https://github.com/jacobemanuel/gaussian-splatting-vision-pro) and [rendering large scenes on a standalone headset](https://github.com/jacobemanuel/large-scale-gaussian-splatting).
+- **2023** · Jakub Majewski and Krzysztof Leja. [New challenges, new solutions: How does an IT company navigate in the VUCA era?](https://doi.org/10.15219/em100.1614) *e-mentor* 3(100), 43–50. In Polish.
 
 ## Tools
 
@@ -31,7 +72,3 @@ I'm a software engineer in Munich with a background in Management & Technology. 
 - **XR and 3D:** Unity, OpenXR, RealityKit, PolySpatial, SwiftUI, Metal, Blender, Unity Asset Transformer (Pixyz)
 - **Machine learning:** PyTorch, NumPy, scikit-learn, local embedding and reranker models
 - **GPU and cloud:** OpenSplat (CUDA, LibTorch), Google Cloud
-
-## About
-
-I study Management & Technology at TUM with Computer Engineering as my technology specialization. Before that I did an M.Sc. in Management, specialising in Quality and Innovation Projects Management, at Gdańsk University of Technology, graduating with distinction. I'm also Head of Strategic Development at [TUM-XR](https://tum-xr.com/), the university's student XR initiative, and a Senior Associate at [XR Association Munich e.V.](https://www.linkedin.com/company/xrmunich/)
